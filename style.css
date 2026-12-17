@@ -238,29 +238,169 @@ footer {
 
 /* Mobile Responsive Design */
 
+/* Mobile Responsive Design */
+
 @media (max-width: 768px) {
+
+    /* Navigation */
+    header {
+        padding: 18px 15px;
+    }
 
     nav {
         flex-direction: column;
-        gap: 20px;
+        gap: 18px;
+    }
+
+    nav h2 {
+        font-size: 24px;
     }
 
     nav ul {
+        display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 12px;
+        gap: 12px 18px;
     }
 
     nav ul li {
         margin: 0;
     }
 
-    .home-content h1 {
-        font-size: 38px;
+    nav ul li a {
+        font-size: 14px;
     }
 
+
+    /* Home Section */
+    #home {
+        min-height: auto;
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        padding: 60px 20px;
+        gap: 30px;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content h2 {
+        font-size: 20px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .profile-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+
+    /* All Sections */
+    section {
+        padding: 50px 20px;
+    }
+
+    .heading {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+
+    /* About Section */
+    .content {
+        padding: 20px;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+
+    /* Education Section */
+    .box {
+        padding: 22px 15px;
+    }
+
+    .box h2 {
+        font-size: 20px;
+    }
+
+
+    /* Skills Section */
+    .skills-container {
+        gap: 12px;
+    }
+
+    .skill {
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+
+
+    /* Projects Section */
     .project-container {
         flex-direction: column;
+        gap: 18px;
+    }
+
+    .project {
+        width: 100%;
+        min-width: 0;
+        padding: 22px;
+    }
+
+    .project h2 {
+        font-size: 19px;
+    }
+
+    .project p {
+        font-size: 14px;
+    }
+
+
+    /* Contact Section */
+    #contact p {
+        font-size: 14px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* Footer */
+    footer {
+        padding: 18px 10px;
+        font-size: 13px;
+    }
+}
+
+
+/* Small Mobile Screens */
+
+@media (max-width: 400px) {
+
+    nav ul {
+        gap: 10px 13px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .home-content h1 {
+        font-size: 31px;
+    }
+
+    .profile-photo {
+        width: 160px;
+        height: 160px;
+    }
+
+    .heading {
+        font-size: 25px;
     }
 
 }
