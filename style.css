@@ -139,22 +139,54 @@ section {
 
 /* Education Section */
 
-.box {
+.education-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.education-box {
     background-color: #27272a;
-    padding: 30px;
-    text-align: center;
-    border-radius: 10px;
+    padding: 25px;
+    border-left: 4px solid #c084fc;
+    border-radius: 8px;
 }
 
-.box h2 {
+.education-box h2 {
     color: #c084fc;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
-.box p {
-    margin: 10px;
-    color: #d4d4d8;
+.education-box h3 {
+    color: #a3e635;
+    margin-bottom: 10px;
 }
+
+.education-box p {
+    color: #d4d4d8;
+    margin: 8px 0;
+}
+
+
+/* Home Buttons */
+
+.home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.resume-btn {
+    background-color: transparent;
+    color: #c084fc;
+    border: 1px solid #c084fc;
+}
+
+.resume-btn:hover {
+    background-color: #9333ea;
+    color: white;
+}
+
 
 
 /* Skills Section */
@@ -401,6 +433,15 @@ footer {
 
     .heading {
         font-size: 25px;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .home-buttons .btn {
+        padding: 12px 18px;
+        font-size: 14px;
     }
 
 }
